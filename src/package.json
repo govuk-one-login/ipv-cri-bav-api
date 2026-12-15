@@ -84,5 +84,8 @@
   "engines": {
    "node": "24.*"
   },
+  "overrides": {
+    "cross-spawn": "7.1.0"
+  },
   "type": "module"
 }
